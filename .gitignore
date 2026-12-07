@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+downloads_cache/
+preview_shots/
+cookies.txt
+*.cookies.txt
