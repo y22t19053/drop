@@ -1,5 +1,17 @@
 # Drop
 
+> **Zero-build static multi-platform video & LivePhoto extractor running directly on GitHub Pages, with an optional single-file Cloudflare Worker edge relay.**
+
+**Live Web App:** [https://y22t19053.github.io/drop/](https://y22t19053.github.io/drop/) · **License:** [MIT](./LICENSE)
+
+### English Summary
+
+- **100% Static & Instant:** Runs directly on GitHub Pages with zero build step or persistent backend server; installable as a mobile/desktop PWA.
+- **Share-Text URL Extraction:** Paste raw share text from X (Twitter), TikTok, Xiaohongshu, Douyin, or Bilibili and automatically strip tracking text to resolve clean media streams (MP4, LivePhoto motion photos, multi-image galleries).
+- **Resilient Multi-Node Fallback + Private Edge Worker:** Built-in client-side fallback mesh paired with an optional single-file [`worker/worker.js`](./worker/worker.js) deployable to Cloudflare Workers (supports private high-concurrency parsing and self-hosted Cobalt bridging).
+
+---
+
 零构建依赖、纯静态托管的多平台无水印视频与实况图集提取网页。直接挂载于 **GitHub Pages**，手机与桌面浏览器随时打开即用。
 
 ## 特性
